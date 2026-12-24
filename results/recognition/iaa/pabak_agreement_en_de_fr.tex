@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{Pairwise agreement and PABAK by language.}
+\label{tab:pabak-agreement}
+\begin{tabular}{lrrrrrr}
+\toprule
+Language & \multicolumn{2}{c}{de} & \multicolumn{2}{c}{en} & \multicolumn{2}{c}{fr} \\
+Metric & PABAK & Agreement & PABAK & Agreement & PABAK & Agreement \\
+\midrule
+Humans & 0.6107 & 0.8053 & 0.5877 & 0.7939 & 0.4267 & 0.7133 \\
+FT de & 0.6844 & 0.8422 & 0.5422 & 0.7711 & 0.8067 & 0.9033 \\
+FT en & 0.5889 & 0.7944 & 0.6089 & 0.8044 & 0.7156 & 0.8578 \\
+FT fr & 0.6000 & 0.8000 & 0.4356 & 0.7178 & 0.5711 & 0.7856 \\
+FT multi & 0.6200 & 0.8100 & 0.6156 & 0.8078 & 0.5711 & 0.7856 \\
+All FT & 0.5016 & 0.7508 & 0.5343 & 0.7671 & 0.4556 & 0.7278 \\
+Best 5 LLMs & 0.7093 & 0.8547 & 0.6800 & 0.8400 & 0.7733 & 0.8867 \\
+Prompted 7/8B LLMs & 0.2911 & 0.6456 & 0.3289 & 0.6644 & 0.4444 & 0.7222 \\
+Humans + FT de & 0.6259 & 0.8130 & 0.5268 & 0.7634 & 0.5694 & 0.7847 \\
+Humans + FT en & 0.5489 & 0.7744 & 0.5361 & 0.7681 & 0.5581 & 0.7791 \\
+Humans + FT fr & 0.4511 & 0.7256 & 0.4122 & 0.7061 & 0.4521 & 0.7261 \\
+Humans + FT multi & 0.5785 & 0.7893 & 0.5752 & 0.7876 & 0.4890 & 0.7445 \\
+Humans + All FT & 0.5043 & 0.7522 & 0.5273 & 0.7637 & 0.4561 & 0.7280 \\
+Humans + Best 5 LLMs & 0.6030 & 0.8015 & 0.6297 & 0.8149 & 0.6425 & 0.8212 \\
+Humans + Prompted 7/8B LLMs & 0.4430 & 0.7215 & 0.4190 & 0.7095 & 0.4507 & 0.7253 \\
+\bottomrule
+\end{tabular}
+\end{table}
